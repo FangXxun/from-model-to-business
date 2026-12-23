@@ -1,0 +1,16 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Keep secrets out even in the public repo
+.env
+.env.*
+*.key
+*.pem
+*token*
+*cookie*
+*secret*
+credentials.json

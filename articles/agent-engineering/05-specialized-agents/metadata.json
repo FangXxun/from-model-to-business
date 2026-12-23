@@ -1,0 +1,19 @@
+{
+  "id": "agent-engineering-05",
+  "series": "agent-engineering",
+  "order": 5,
+  "title": {
+    "zh-CN": "从通用 Agent 到专业 Agent",
+    "en": ""
+  },
+  "status": "draft",
+  "version": "0.1",
+  "tags": [
+    "AI",
+    "Agent",
+    "FDE",
+    "Specialized Agent"
+  ],
+  "cover": null,
+  "translationStatus": "pending"
+}

@@ -1,0 +1,23 @@
+{
+  "id": "agent-engineering-02",
+  "series": "agent-engineering",
+  "order": 2,
+  "title": {
+    "zh-CN": "重新理解 Agent 的运行机制：从单次决策到持续执行",
+    "en": "Rethinking Agent Runtime: From Single Decisions to Continuous Execution"
+  },
+  "summary": {
+    "zh-CN": "从单次决策到持续执行，厘清 ReAct、Agent Loop、Workflow 与规划执行各自的层次与业务边界。",
+    "en": "From single decisions to continuous execution—clarifying the distinct layers and boundaries of ReAct, Agent Loop, Workflow, and planning."
+  },
+  "status": "draft",
+  "version": "1.0",
+  "tags": [
+    "AI",
+    "Agent",
+    "Runtime",
+    "Architecture"
+  ],
+  "cover": "assets/cover-zh-CN.png",
+  "translationStatus": "synced"
+}

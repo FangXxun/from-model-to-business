@@ -1,0 +1,18 @@
+{
+  "id": "agent-engineering-04",
+  "series": "agent-engineering",
+  "order": 4,
+  "title": {
+    "zh-CN": "Agent 的工具工程",
+    "en": ""
+  },
+  "status": "draft",
+  "version": "0.1",
+  "tags": [
+    "AI",
+    "Agent",
+    "Tool Engineering"
+  ],
+  "cover": null,
+  "translationStatus": "pending"
+}

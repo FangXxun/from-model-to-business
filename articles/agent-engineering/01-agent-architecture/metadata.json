@@ -1,0 +1,23 @@
+{
+  "id": "agent-engineering-01",
+  "series": "agent-engineering",
+  "order": 1,
+  "title": {
+    "zh-CN": "从 LLM 到 Agent：重新理解 AI 智能体的系统架构",
+    "en": "From LLM to Agent: Rethinking the System Architecture of AI Agents"
+  },
+  "summary": {
+    "zh-CN": "从大模型本身出发，推导 Agent 的基础架构：一个智能核心（LLM）与上下文、工具、运行三个工程体系。",
+    "en": "Deriving the core architecture of an AI Agent from the LLM up: one intelligent core surrounded by Context, Tool, and Runtime systems."
+  },
+  "status": "draft",
+  "version": "1.0",
+  "tags": [
+    "AI",
+    "Agent",
+    "Architecture",
+    "FDE"
+  ],
+  "cover": "assets/cover-zh-CN.png",
+  "translationStatus": "synced"
+}
