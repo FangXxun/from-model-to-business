@@ -22,7 +22,7 @@
 | --- | --- | --- | --- | --- |
 | 01 | 从 LLM 到 Agent：重新理解 AI 智能体的系统架构 | [01-agent-architecture](01-agent-architecture/) | 已导入完整中文稿，精修中 | synced |
 | 02 | 重新理解 Agent 的运行机制：从单次决策到持续执行 | [02-agent-runtime](02-agent-runtime/) | 已导入新中文稿，精修中 | synced |
-| 03 | Agent 的上下文工程 | [03-context-engineering](03-context-engineering/) | 待创作 | pending |
+| 03 | 重新理解 Agent 的上下文工程：如何为大模型构建前世今生 | [03-context-engineering](03-context-engineering/) | 已导入完整中文稿，精修中 | synced |
 | 04 | Agent 的工具工程 | [04-tool-engineering](04-tool-engineering/) | 待创作 | pending |
 | 05 | 从通用 Agent 到专业 Agent | [05-specialized-agents](05-specialized-agents/) | 待创作 | pending |
 

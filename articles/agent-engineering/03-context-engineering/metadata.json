@@ -3,17 +3,21 @@
   "series": "agent-engineering",
   "order": 3,
   "title": {
-    "zh-CN": "Agent 的上下文工程",
-    "en": ""
+    "zh-CN": "重新理解 Agent 的上下文工程：如何为大模型构建前世今生",
+    "en": "Rethinking Context Engineering for Agents: Building the Past and Present for LLMs"
+  },
+  "summary": {
+    "zh-CN": "拆解 Context System 的信息分类、记忆演进、获取方式与动态构建，解释如何为模型按需构建“前世今生”。",
+    "en": "Breaking down Context System categories, evolving memory, retrieval timing, and dynamic assembly—building the relevant past and present on demand."
   },
   "status": "draft",
-  "version": "0.1",
+  "version": "1.0",
   "tags": [
     "AI",
     "Agent",
     "Context Engineering",
     "RAG"
   ],
-  "cover": null,
-  "translationStatus": "pending"
+  "cover": "assets/cover-zh-CN.png",
+  "translationStatus": "synced"
 }
